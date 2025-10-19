@@ -1,10 +1,10 @@
 # frozen_string_literal: true
 
-RSpec.describe AliasRelationship do
+RSpec.describe AliasAssociation do
   let(:test_model_class) do
     Class.new(ActiveRecord::Base) do
       self.table_name = "orders"
-      include AliasRelationship
+      include AliasAssociation
 
       belongs_to :user
       belongs_to :income_payment_system, class_name: "PaymentSystem"

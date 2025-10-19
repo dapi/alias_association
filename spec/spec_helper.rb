@@ -2,7 +2,7 @@
 
 require "bundler/setup"
 require "active_record"
-require "alias_relationship"
+require "alias_association"
 
 # Configure a test database
 ActiveRecord::Base.establish_connection(

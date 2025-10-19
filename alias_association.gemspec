@@ -1,16 +1,16 @@
 # frozen_string_literal: true
 
-require_relative "lib/alias_relationship/version"
+require_relative "lib/alias_association/alias_association_version"
 
 Gem::Specification.new do |spec|
-  spec.name = "alias_relationship"
-  spec.version = AliasRelationship::VERSION
+  spec.name = "alias_association"
+  spec.version = AliasAssociation::VERSION
   spec.authors = ["Danil Pismenny"]
   spec.email = ["danil@brandymint.ru"]
 
   spec.summary = "ActiveRecord concern for creating aliases for associations"
   spec.description = "A Ruby on Rails concern that provides a simple way to create aliases for ActiveRecord associations, including both getter and setter methods."
-  spec.homepage = "https://github.com/dapi/alias_relationship"
+  spec.homepage = "https://github.com/dapi/alias_association"
   spec.license = "MIT"
   spec.required_ruby_version = ">= 3.0.0"
 

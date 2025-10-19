@@ -1,16 +1,16 @@
-# AliasRelationship
+# AliasAssociation
 
-[![Gem Version](https://badge.fury.io/rb/alias_relationship.svg)](https://badge.fury.io/rb/alias_relationship)
-[![RSpec](https://github.com/dapi/alias_relationship/workflows/RSpec/badge.svg)](https://github.com/dapi/alias_relationship/actions)
+[![Gem Version](https://badge.fury.io/rb/alias_association.svg)](https://badge.fury.io/rb/alias_association)
+[![RSpec](https://github.com/dapi/alias_association/workflows/RSpec/badge.svg)](https://github.com/dapi/alias_association/actions)
 
-AliasRelationship is a Ruby on Rails concern that provides a simple way to create aliases for ActiveRecord associations, including both getter and setter methods.
+AliasAssociation is a Ruby on Rails concern that provides a simple way to create aliases for ActiveRecord associations, including both getter and setter methods.
 
 ## Installation
 
 Add this line to your application's Gemfile:
 
 ```ruby
-gem 'alias_relationship'
+gem 'alias_association'
 ```
 
 And then execute:
@@ -21,11 +21,11 @@ bundle install
 
 ## Usage
 
-Include the `AliasRelationship` concern in your ActiveRecord model and use the `alias_association` class method to create aliases for existing associations.
+Include the `AliasAssociation` concern in your ActiveRecord model and use the `alias_association` class method to create aliases for existing associations.
 
 ```ruby
 class Order < ApplicationRecord
-  include AliasRelationship
+  include AliasAssociation
 
   belongs_to :user
   belongs_to :income_payment_system, class_name: 'PaymentSystem'
@@ -101,7 +101,7 @@ To install this gem onto your local machine, run `bundle exec rake install`. To 
 
 ## Contributing
 
-Bug reports and pull requests are welcome on GitHub at https://github.com/dapi/alias_relationship.
+Bug reports and pull requests are welcome on GitHub at https://github.com/dapi/alias_association.
 
 ## License
 

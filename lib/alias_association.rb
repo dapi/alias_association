@@ -1,10 +1,10 @@
 # frozen_string_literal: true
 
-require_relative "alias_relationship/version"
+require_relative "alias_association/alias_association_version"
 require "active_support/concern"
 
 # This module provides functionality to create aliases for ActiveRecord associations
-module AliasRelationship
+module AliasAssociation
   extend ActiveSupport::Concern
 
   class_methods do
