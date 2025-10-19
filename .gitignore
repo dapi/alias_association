@@ -1,0 +1,27 @@
+# frozen_string_literal: true
+
+/.bundle/
+/.yardoc/
+/_yardoc/
+/coverage/
+/doc/
+/pkg/
+/spec/reports/
+/tmp/
+*.log
+
+# rspec failure tracking
+.rspec_status
+
+# Gemfile lock
+Gemfile.lock
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
